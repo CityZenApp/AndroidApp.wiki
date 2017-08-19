@@ -1,0 +1,1 @@
+Welcome to the CityZen-Android wiki! Here we will document all the elements of the project including software documentation and localization. Contact us if you have any questions by email: ping@cityzenapp.co. 
