@@ -9,4 +9,4 @@ A list of all the contributors related to the project will be published soon her
 (to be added soon)
 
 = Other =
-(to be added soon)
+* OpenStreetMap contributors (as mentioned here http://www.openstreetmap.org/copyright)
