@@ -1,0 +1,1 @@
+All content in this wiki re published under a Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)  license, unless otherwise noted. 
