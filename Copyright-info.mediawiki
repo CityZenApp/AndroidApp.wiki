@@ -1,0 +1,10 @@
+This page will be used to document all the issues related to the legal elements of the project.
+
+= App license =
+(more info soon)
+
+= Visual identity license = 
+(more info soon)
+
+= other information =
+(more info soon)
