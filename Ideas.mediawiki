@@ -1,0 +1,3 @@
+This page is like a scrapbook of ideas that are proposed from contributors of the project.
+
+* Map section: show photos nearby generated from Wikimedia Commons (or other open knowledge source).
