@@ -1,7 +1,7 @@
 # Some notes from comments of different users related tho the project. 
 
 ## Categories and data source
-* Cafes ("amenity", "cafe")
+* Cafes ("amenity", "cafe"/// )
 * Bars/Clubs ("amenity", "bar")
 * Restaurants ("amenity", "restaurant")
 * Fast food ("amenity", "fast_food")
@@ -14,6 +14,8 @@
 * Mobile phone store ("shop", "mobile_phone")
 * Super Markets ("shop", "supermarket")
 * Shopping Malls ( ping @rskikuli )
-* Parkings (ping @rskikuli )
+* Parkings ("amenity", "parking"///"amenity", parking_space")
+* Rent a bicycle ("amenity", "bicycle_rental")
+* Rent a car & Care sharing ("amenity", "car_rental"///"amenity", "car_sharing")
 
 All the amenities are based on this link: http://wiki.openstreetmap.org/wiki/Map_Features
