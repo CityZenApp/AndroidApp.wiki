@@ -2,7 +2,7 @@
 
 ## Categories and data source
 * Cafes ("amenity", "cafe"/// )
-* Bars/Clubs ("amenity", "bar")
+* Bars/Clubs ("amenity", "bar"///"amenity","nightclub"///)
 * Restaurants ("amenity", "restaurant")
 * Fast food ("amenity", "fast_food")
 * Tourist attractions ("tourism", "attraction" //// "historic", "monument")
