@@ -1,7 +1,7 @@
 # Some notes from comments of different users related tho the project. 
 
 ## Categories and data source
-* Cafes ("amenity", "cafe"/// )
+* Cafes ("amenity", "cafe"///"shop", "coffee" )
 * Bars/Clubs ("amenity", "bar"///"amenity","nightclub"///)
 * Restaurants ("amenity", "restaurant")
 * Fast food ("amenity", "fast_food")
