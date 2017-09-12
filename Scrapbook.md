@@ -5,7 +5,7 @@
 * Bars/Clubs> (amenity=bar, amenity=nightclub, amenity=pub)
 * Restaurants> (amenity=restaurant, amenity=food_court, )
 * Fast food> (amenity=fast_food)
-* Tourism> (tourism=attraction, tourism=aquarium, tourism=artwork, tourism=camp_site, tourism=caravan_site, tourism=chalet, tourism=gallery, tourism=information, tourism=museum, tourism=picnic_site, tourism=theme_park, tourism=viewpoint, tourism=zoo, tourism=wilderness_hut, tourism=yes, historic=aircraft, historic=aqueduct, historic=archaeological_site, historic=battlefield, historic=boundary_stone, historic=building, historic=cannon, historic=castle, historic=city_gate, historic=farm, historic=fort, historic=gallows, historic=locomotive, historic=manor, historic=memorial, historic=milestone, historic=monastery, amenity=monastery, historic=monument, historic=optical_telegraph, historic=pillory, historic=railway_car, historic=ruins, historic=rune_stone, historic=ship, historic=tomb, historic=tower, historic=wayside_cross, historic=wayside_shrine)  
+* Tourism> tourism=museum, tourism=information, tourism=attraction, tourism=yes, historic=monument, tourism=zoo 
 * Hotels/Hostels> (building=hotel, tourism=hotel, tourism=apartment, tourism=guest_house, tourism=hostel, tourism=motel) 
 * Transportation> (amenity=bus_station, public_transport=station, amenity=taxi, public_transport=stop_position, public_transport=platform, public_transport=station, public_transport=stop_area, building=train_station) building=transportation, highway=bus_stop, public_transport=stop_area, railway=station, railway=tram_stop)  
 * Gas stations> (amenity=fuel, shop=fuel)
@@ -18,4 +18,8 @@
 * Rent a bicycle> (amenity=bicycle_rental)
 * Rent a car & Care sharing> (amenity=car_rental, amenity=car_sharing)
 
-All the amenities are based on this link: http://wiki.openstreetmap.org/wiki/Map_Features
+All the amenities are based on this link: http://wiki.openstreetmap.org/wiki/Map_Features.
+
+===
+In the future these features can be added:
+//// (tourism=attraction, tourism=aquarium, tourism=artwork, tourism=camp_site, tourism=caravan_site, tourism=chalet, tourism=gallery, tourism=information, tourism=museum, tourism=picnic_site, tourism=theme_park, tourism=viewpoint, tourism=zoo, tourism=wilderness_hut, tourism=yes, historic=aircraft, historic=aqueduct, historic=archaeological_site, historic=battlefield, historic=boundary_stone, historic=building, historic=cannon, historic=castle, historic=city_gate, historic=farm, historic=fort, historic=gallows, historic=locomotive, historic=manor, historic=memorial, historic=milestone, historic=monastery, amenity=monastery, historic=monument, historic=optical_telegraph, historic=pillory, historic=railway_car, historic=ruins, historic=rune_stone, historic=ship, historic=tomb, historic=tower, historic=wayside_cross, historic=wayside_shrine) 
