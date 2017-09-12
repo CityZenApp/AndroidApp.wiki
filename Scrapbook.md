@@ -7,7 +7,7 @@
 * Fast food> (amenity=fast_food)
 * Tourism> tourism=museum, tourism=information, tourism=attraction, tourism=yes, historic=monument, tourism=zoo 
 * Hotels/Hostels> (building=hotel, tourism=hotel, tourism=apartment, tourism=guest_house, tourism=hostel, tourism=motel) 
-* Transportation> (amenity=bus_station, public_transport=station, amenity=taxi, public_transport=stop_position, public_transport=platform, public_transport=station, public_transport=stop_area, building=train_station) building=transportation, highway=bus_stop, public_transport=stop_area, railway=station, railway=tram_stop)  
+* Transportation> amenity=taxi, amenity=bus_station, railway=station, highway=bus_stop, railway=tram_stop, public_transport=station
 * Gas stations> (amenity=fuel, shop=fuel)
 * Pharmacy/Healthcare> (amenity=clinic, amenity=doctors, amenity=dentist, amenity=hospital, amenity=pharmacy, shop=herbalist, healthcare=alternative) 
 * Banks/ATMs/Exchange> (amenity=atm, amenity=bank, amenity=bureau_de_change)
@@ -21,5 +21,8 @@
 All the amenities are based on this link: http://wiki.openstreetmap.org/wiki/Map_Features.
 
 ===
-In the future these features can be added:
+In the future these features can be added for 'Tourism' category:
 //// (tourism=attraction, tourism=aquarium, tourism=artwork, tourism=camp_site, tourism=caravan_site, tourism=chalet, tourism=gallery, tourism=information, tourism=museum, tourism=picnic_site, tourism=theme_park, tourism=viewpoint, tourism=zoo, tourism=wilderness_hut, tourism=yes, historic=aircraft, historic=aqueduct, historic=archaeological_site, historic=battlefield, historic=boundary_stone, historic=building, historic=cannon, historic=castle, historic=city_gate, historic=farm, historic=fort, historic=gallows, historic=locomotive, historic=manor, historic=memorial, historic=milestone, historic=monastery, amenity=monastery, historic=monument, historic=optical_telegraph, historic=pillory, historic=railway_car, historic=ruins, historic=rune_stone, historic=ship, historic=tomb, historic=tower, historic=wayside_cross, historic=wayside_shrine) 
+===
+In the future these features can be added for 'Transportation' category:
+(amenity=bus_station, public_transport=station, amenity=taxi, public_transport=stop_position, public_transport=platform, public_transport=station, public_transport=stop_area, building=train_station) building=transportation, highway=bus_stop, public_transport=stop_area, railway=station, railway=tram_stop)  
