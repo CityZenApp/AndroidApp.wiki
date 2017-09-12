@@ -7,7 +7,7 @@
 * Fast food> (amenity=fast_food)
 * Tourism> tourism=museum, tourism=information, tourism=attraction, tourism=yes, historic=monument, tourism=zoo 
 * Hotels/Hostels> (building=hotel, tourism=hotel, tourism=apartment, tourism=guest_house, tourism=hostel, tourism=motel) 
-* Transportation> amenity=taxi, amenity=bus_station, railway=station, highway=bus_stop, railway=tram_stop, public_transport=station
+* Transportation> amenity=taxi, amenity=bus_station, railway=station, highway=bus_stop, railway=tram_stop, public_transport=station, railway=subway_entrance
 * Gas stations> (amenity=fuel, shop=fuel)
 * Pharmacy/Healthcare> (amenity=clinic, amenity=doctors, amenity=dentist, amenity=hospital, amenity=pharmacy, shop=herbalist, healthcare=alternative) 
 * Banks/ATMs/Exchange> (amenity=atm, amenity=bank, amenity=bureau_de_change)
