@@ -1,0 +1,1 @@
+Testing a new category on the wiki
